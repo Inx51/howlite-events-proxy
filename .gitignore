@@ -1,0 +1,7 @@
+.vscode
+src/.local.env
+src/howlite-resources.exe
+
+/src/main.exe
+/src/tmp
+/tmp
